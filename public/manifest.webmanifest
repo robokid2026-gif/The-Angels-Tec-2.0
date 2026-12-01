@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "The Angels Tec",
+  "short_name": "Angels Tec",
+  "description": "An expressive, interactive AI companion shaped like an upside-down blue water droplet with an angelic halo, genie particles, tactile physics, persistent chat history, and real-time voice conversation.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#99A6D3",
+  "background_color": "#FFFFFF",
+  "categories": ["productivity", "utilities", "entertainment"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

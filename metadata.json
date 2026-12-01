@@ -1,0 +1,10 @@
+{
+  "name": "Remix  The Angels Tec 20.0",
+  "description": "An expressive, interactive AI companion shaped like an upside-down blue water droplet with an angelic halo, genie particles, tactile physics, persistent chat history, and real-time voice conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
